@@ -1,0 +1,31 @@
+# CLI / terminal interface
+typer
+rich
+
+# Config and environment variables
+python-dotenv
+pydantic
+pydantic-settings
+
+# File parsing
+pypdf
+python-docx
+beautifulsoup4
+markdown
+
+# Text splitting / token counting
+tiktoken
+
+# Embeddings and vector storage
+sentence-transformers
+chromadb
+
+# Metadata / document database
+sqlalchemy
+
+# Local model API calls, especially Ollama
+requests
+
+# File watching and indexing utilities
+watchdog
+tqdm
