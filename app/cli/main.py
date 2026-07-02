@@ -14,6 +14,11 @@ def index() -> None:
 @app.command()
 def ask(question: str) -> None:
   chunks = retrieve_similar_chunks(question)
+
+  if not chunks:
+    print("Jarvis: I do not have any indexed vectors yet. Run `python -m app.cli.main index` first.")
+    return
+
   prompt = build_prompt(question, chunks)
   answer = generate_answer(prompt)
 
@@ -47,6 +52,11 @@ def chat() -> None:
       continue
 
     chunks = retrieve_similar_chunks(question)
+
+    if not chunks:
+      print("\nJarvis: I do not have any indexed vectors yet. Run `python -m app.cli.main index` first.")
+      continue
+
     prompt = build_prompt(question, chunks)
     answer = generate_answer(prompt)
 

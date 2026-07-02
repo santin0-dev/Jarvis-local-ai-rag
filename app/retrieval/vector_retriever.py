@@ -6,6 +6,9 @@ from app.indexing.vector_store import get_collection
 def retrieve_similar_chunks(query: str, top_k: int | None = None) -> list[dict]:
     collection = get_collection()
 
+    if collection.count() == 0:
+        return []
+
     query_embedding = embed_text(query)
     number_of_results = top_k or settings.default_top_k
 
