@@ -4,6 +4,7 @@ __pycache__/
 .env
 data/
 indexes/
+models/
 *.db
 *.sqlite
 *.sqlite3

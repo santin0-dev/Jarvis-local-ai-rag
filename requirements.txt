@@ -29,3 +29,7 @@ requests
 # File watching and indexing utilities
 watchdog
 tqdm
+
+# Offline voice recognition
+vosk
+sounddevice
